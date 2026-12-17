@@ -120,19 +120,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3486670210d098f42800b040900c9d82, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.38268325
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3486670210d098f42800b040900c9d82, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3486670210d098f42800b040900c9d82, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9238796
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3486670210d098f42800b040900c9d82, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3486670210d098f42800b040900c9d82, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -150,6 +150,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: MOD_TankEnemy
       objectReference: {fileID: 0}
+    - target: {fileID: 3534619687524090403, guid: 3486670210d098f42800b040900c9d82, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 6d20f093f1c94484f99b5231aec75f61, type: 2}
+    - target: {fileID: 3534619687524090403, guid: 3486670210d098f42800b040900c9d82, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 708cc0cff396c0546a7e6d419ef1f3d6, type: 2}
+    - target: {fileID: 3534619687524090403, guid: 3486670210d098f42800b040900c9d82, type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: 26961f7abcb892543ad01cef74356639, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

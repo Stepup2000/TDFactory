@@ -34,19 +34,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.38268325
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9238796
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -60,6 +60,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -5966577519969424555, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: ced1bbe613a1e0e4182937d052d32995, type: 2}
+    - target: {fileID: -5966577519969424555, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
+      propertyPath: m_Materials.Array.data[1]
+      value: 
+      objectReference: {fileID: 2100000, guid: 7d83b9711db7160458d9bfa404d8b7ee, type: 2}
+    - target: {fileID: -5966577519969424555, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
+      propertyPath: m_Materials.Array.data[2]
+      value: 
+      objectReference: {fileID: 2100000, guid: 89d680702ead9ca468d57f3b46a84e5c, type: 2}
     - target: {fileID: 919132149155446097, guid: 3ce579455a01c344d8e6b3e521e9df9f, type: 3}
       propertyPath: m_Name
       value: MOD_SprinterEnemy
