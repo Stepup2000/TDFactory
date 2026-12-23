@@ -63,6 +63,38 @@ MonoBehaviour:
     m_Key: Tower
     m_Metadata:
       m_Items: []
+  - m_Id: 248679856487833600
+    m_Key: Traits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684544188784640
+    m_Key: Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684810992656384
+    m_Key: Fire rate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684909445554176
+    m_Key: Magazine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248685043168354304
+    m_Key: DPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248685136894271488
+    m_Key: Per shot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687599462424576
+    m_Key: Shots / seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687736758771712
+    m_Key: Damage / seconds
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

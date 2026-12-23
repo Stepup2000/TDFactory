@@ -72,10 +72,45 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 1457353355052449800
+  - m_Id: 248679856487833600
+    m_Localized: Eigenshaften
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684544188784640
+    m_Localized: Schaden
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449800
+  - m_Id: 248684810992656384
+    m_Localized: Feuerrate
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449800
+  - m_Id: 248684909445554176
+    m_Localized: Magazin
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449800
+  - m_Id: 248685043168354304
+    m_Localized: DPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248685136894271488
+    m_Localized: Pro Schuss
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687599462424576
+    m_Localized: "Sch\xFCsse / sekunde"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687736758771712
+    m_Localized: Schaden / sekunde
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
     - rid: 1457353355052449800
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff0300
+        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff030000a080889b81730300a0409c8481730300a0807d46817303

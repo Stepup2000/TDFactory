@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,6 +11,8 @@ public class TowerBuilder : MonoBehaviour
 {
     [SerializeField] int _rotationAmount = 90;
     [SerializeField] float _rotationCooldown = 0.5f;
+
+    public static event Action<ModuleStats> OnTowerSelected;
 
     private static TowerBuilder instance;
     private List<TowerPart> _allTowerParts;

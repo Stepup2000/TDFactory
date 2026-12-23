@@ -72,10 +72,45 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 1457353355052449798
+  - m_Id: 248679856487833600
+    m_Localized: Eigenschappen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684544188784640
+    m_Localized: Schade
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449798
+  - m_Id: 248684810992656384
+    m_Localized: Vuursnelheid
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449798
+  - m_Id: 248684909445554176
+    m_Localized: Magazijn
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449798
+  - m_Id: 248685043168354304
+    m_Localized: DPS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248685136894271488
+    m_Localized: Per schot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687599462424576
+    m_Localized: Schoten / seconde
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248687736758771712
+    m_Localized: Schade / seconde
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
     - rid: 1457353355052449798
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff0300
+        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff030000a0807d4681730300a0409c8481730300a080889b817303
