@@ -15,84 +15,104 @@ MonoBehaviour:
   m_TableCollectionName: UI
   m_TableCollectionNameGuidString: 163681dde1344ac4b82eb17085a2eaee
   m_Entries:
-  - m_Id: 844573483008
-    m_Key: Health
-    m_Metadata:
-      m_Items: []
-  - m_Id: 530353004544
-    m_Key: Menu
-    m_Metadata:
-      m_Items: []
-  - m_Id: 803960037376
-    m_Key: Money
-    m_Metadata:
-      m_Items: []
-  - m_Id: 985695035392
-    m_Key: Costs
-    m_Metadata:
-      m_Items: []
-  - m_Id: 208083656704
-    m_Key: Play
-    m_Metadata:
-      m_Items: []
-  - m_Id: 419883425792
-    m_Key: Quit
+  - m_Id: 306725298176
+    m_Key: Workshop
     m_Metadata:
       m_Items: []
   - m_Id: 733957103616
     m_Key: Wave
     m_Metadata:
       m_Items: []
-  - m_Id: 306725298176
-    m_Key: Workshop
-    m_Metadata:
-      m_Items: []
-  - m_Id: 9827006849024
-    m_Key: Test
-    m_Metadata:
-      m_Items: []
-  - m_Id: 12171048165376
-    m_Key: Defeat
-    m_Metadata:
-      m_Items: []
-  - m_Id: 293813599903744
-    m_Key: EmptySlot
+  - m_Id: 248679856487833600
+    m_Key: Traits
     m_Metadata:
       m_Items: []
   - m_Id: 1124966795878400
     m_Key: Tower
     m_Metadata:
       m_Items: []
-  - m_Id: 248679856487833600
-    m_Key: Traits
+  - m_Id: 9827006849024
+    m_Key: Test
     m_Metadata:
       m_Items: []
-  - m_Id: 248684544188784640
-    m_Key: Damage
+  - m_Id: 248687599462424576
+    m_Key: Seconds
     m_Metadata:
       m_Items: []
-  - m_Id: 248684810992656384
-    m_Key: Fire rate
+  - m_Id: 248687736758771712
+    m_Key: ReloadTime
+    m_Metadata:
+      m_Items: []
+  - m_Id: 419883425792
+    m_Key: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011537156497408
+    m_Key: PREF_RaygunModule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011083370553344
+    m_Key: PREF_MachineGunModule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011993832316928
+    m_Key: Pref_DoomstickModule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011178245709824
+    m_Key: PREF_CannonModule
+    m_Metadata:
+      m_Items: []
+  - m_Id: 208083656704
+    m_Key: Play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248685136894271488
+    m_Key: PerShot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 803960037376
+    m_Key: Money
+    m_Metadata:
+      m_Items: []
+  - m_Id: 530353004544
+    m_Key: Menu
     m_Metadata:
       m_Items: []
   - m_Id: 248684909445554176
     m_Key: Magazine
     m_Metadata:
       m_Items: []
+  - m_Id: 844573483008
+    m_Key: Health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684810992656384
+    m_Key: FireRate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 293813599903744
+    m_Key: EmptySlot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12171048165376
+    m_Key: Defeat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 248684544188784640
+    m_Key: Damage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 985695035392
+    m_Key: Costs
+    m_Metadata:
+      m_Items: []
   - m_Id: 248685043168354304
-    m_Key: DPS
+    m_Key: Shots/s
     m_Metadata:
       m_Items: []
-  - m_Id: 248685136894271488
-    m_Key: Per shot
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248687599462424576
-    m_Key: Shots / seconds
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248687736758771712
-    m_Key: Damage / seconds
+  - m_Id: 249031026732425216
+    m_Key: Projectiles
     m_Metadata:
       m_Items: []
   m_Metadata:

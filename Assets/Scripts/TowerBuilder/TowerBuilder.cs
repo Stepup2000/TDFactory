@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Mathematics;
 using UnityEngine;
 
 /// <summary>
@@ -11,6 +12,7 @@ public class TowerBuilder : MonoBehaviour
 {
     [SerializeField] int _rotationAmount = 90;
     [SerializeField] float _rotationCooldown = 0.5f;
+    [SerializeField] private GameObject TowerStatsDisplay;
 
     public static event Action<ModuleStats> OnTowerSelected;
 
@@ -138,7 +140,7 @@ public class TowerBuilder : MonoBehaviour
         {
             ClearNewDraggable();
             ClearModuleRemover();
-            if (_modulePrefab != _previousModulePrefab)            
+            if (_modulePrefab != _previousModulePrefab)
             {
                 DraggableModule newDraggable = Instantiate<DraggableModule>(draggablePrefab, transform.position, Quaternion.identity);
                 newDraggable.SetModulePrefab(_modulePrefab);
@@ -349,6 +351,47 @@ public class TowerBuilder : MonoBehaviour
                 module.modulePrefab = part.Module;
             }
         }
+    }
+
+    /// <summary>
+    /// Gets the stats of a module for display in the tower preview.
+    /// </summary>
+    /// <param name="module">The module to get stats from.</param>
+    /// <returns>The stats of the module.</returns>
+    public ModuleStats GetModuleStats(GameObject module)
+    {
+        if (module.TryGetComponent<IWeapon>(out IWeapon weaponModule))
+        {
+            ToggleTowerStatsDisplay(true);
+
+            ModuleStats newStats = new ModuleStats();
+            newStats.towerName = module.name;
+            newStats.damage = weaponModule.damageMultiplier;
+            newStats.reloadTime = weaponModule.reloadDuration;
+            newStats.attackSpeed = math.round((1 / weaponModule.shootCooldown) * 10) / 10;
+            newStats.maxAmmo = weaponModule.maxAmmoCount;
+            return newStats;
+        }
+        Debug.LogWarning("No module with stats found");
+        ToggleTowerStatsDisplay(false);
+        return null;
+    }
+
+    /// <summary>
+    /// Updates the tower preview in the UI based on the provided module stats.
+    /// </summary>
+    public void UpdateTowerPreview(GameObject module)
+    {
+        ModuleStats moduleStats = GetModuleStats(module);
+        OnTowerSelected?.Invoke(moduleStats);
+    }
+
+    /// <summary>
+    /// Toggles the display of tower stats in the UI.
+    /// </summary>
+    private void ToggleTowerStatsDisplay(bool isActive)
+    {
+        TowerStatsDisplay?.SetActive(isActive);
     }
 
     /// <summary>

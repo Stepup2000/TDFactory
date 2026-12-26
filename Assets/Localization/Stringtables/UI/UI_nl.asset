@@ -77,22 +77,22 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 248684544188784640
-    m_Localized: Schade
+    m_Localized: 'Schade: {0}'
     m_Metadata:
       m_Items:
       - rid: 1457353355052449798
   - m_Id: 248684810992656384
-    m_Localized: Vuursnelheid
+    m_Localized: 'Vuursnelheid: {0}'
     m_Metadata:
       m_Items:
       - rid: 1457353355052449798
   - m_Id: 248684909445554176
-    m_Localized: Magazijn
+    m_Localized: 'Magazijn: {0}'
     m_Metadata:
       m_Items:
       - rid: 1457353355052449798
   - m_Id: 248685043168354304
-    m_Localized: DPS
+    m_Localized: Schoten / s
     m_Metadata:
       m_Items: []
   - m_Id: 248685136894271488
@@ -100,11 +100,32 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 248687599462424576
-    m_Localized: Schoten / seconde
+    m_Localized: Seconden
     m_Metadata:
       m_Items: []
   - m_Id: 248687736758771712
-    m_Localized: Schade / seconde
+    m_Localized: 'Herlaadtijd: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 1457353355052449798
+  - m_Id: 249011083370553344
+    m_Localized: Mitrailleur
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011178245709824
+    m_Localized: Kanon
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011537156497408
+    m_Localized: Straalgeweer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249011993832316928
+    m_Localized: Helgeweer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 249031026732425216
+    m_Localized: Projectielen
     m_Metadata:
       m_Items: []
   references:
@@ -113,4 +134,4 @@ MonoBehaviour:
     - rid: 1457353355052449798
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff030000a0807d4681730300a0409c8481730300a080889b817303
+        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff030000a0807d4681730300a0409c8481730300a080889b81730300a080d12d847303

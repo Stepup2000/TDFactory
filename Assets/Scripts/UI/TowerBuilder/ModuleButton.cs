@@ -17,4 +17,13 @@ public class ModuleButton : MonoBehaviour
             TowerBuilder.Instance.CreateNewDraggable(_modulePrefab, _draggablePrefab);
         }
     }
+
+    public void UpdateTowerPreview()
+    {
+        if (_modulePrefab != null)
+        {
+            TowerBuilder.Instance.UpdateTowerPreview(_modulePrefab);
+        }
+    }
+
 }
