@@ -53,6 +53,7 @@ public class TowerBuilder : MonoBehaviour
         _allTowerParts = new List<TowerPart>();
         CreateTowerParent();
         SetLoadbuttonsActive();
+        ToggleTowerStatsDisplay(false);
     }
 
 
@@ -360,31 +361,35 @@ public class TowerBuilder : MonoBehaviour
     /// <returns>The stats of the module.</returns>
     public ModuleStats GetModuleStats(GameObject module)
     {
-        ModuleStats newStats = new ModuleStats();
-        newStats.towerName = module.name;
+        if (module == null) return null;
 
-        if (module.TryGetComponent<IModule>(out IModule newModule))
+        ModuleStats newStats = new ModuleStats
         {
-            if (module.TryGetComponent<IWeapon>(out IWeapon weaponModule))
-            {
-                ToggleTowerStatsDisplay(true);
-                newStats.damage = weaponModule.damageMultiplier;
-                newStats.reloadTime = weaponModule.reloadDuration;
-                newStats.attackSpeed = math.round((1 / weaponModule.shootCooldown) * 10) / 10;
-                newStats.maxAmmo = weaponModule.maxAmmoCount;
+            towerName = module.name
+        };
 
-                return newStats;
-            }
+        if (module.TryGetComponent<IWeapon>(out IWeapon weaponModule))
+        {
+            ToggleTowerStatsDisplay(true);
 
-            if (module.TryGetComponent<BodyModule>(out BodyModule bodyModule))
-            {
-                ToggleTowerStatsDisplay(false);
-                return newStats;
-            }            
+            newStats.damage = weaponModule.damageMultiplier;
+            newStats.reloadTime = weaponModule.reloadDuration;
+            newStats.attackSpeed = math.round((1 / weaponModule.shootCooldown) * 10) / 10;
+            newStats.maxAmmo = weaponModule.maxAmmoCount;
+
+            return newStats;
+        }
+
+        if (module.TryGetComponent<BodyModule>(out _) ||
+            module.TryGetComponent<IDetectionModule>(out _))
+        {
+            ToggleTowerStatsDisplay(false);
+            return newStats;
         }
 
         Debug.LogWarning("No module found");
         ToggleTowerStatsDisplay(false);
+
         return newStats;
     }
 

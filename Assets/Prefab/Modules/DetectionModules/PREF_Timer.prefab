@@ -183,7 +183,7 @@ GameObject:
   - component: {fileID: 4589658407877074887}
   - component: {fileID: 3301463609933220555}
   m_Layer: 9
-  m_Name: TimerModule
+  m_Name: PREF_Timer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

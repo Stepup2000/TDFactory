@@ -115,7 +115,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1802960118322827894}
   m_Layer: 9
-  m_Name: PREF_CameraModule
+  m_Name: PREF_Camera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

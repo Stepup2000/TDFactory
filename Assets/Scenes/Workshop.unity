@@ -6642,6 +6642,26 @@ PrefabInstance:
       value: ModuleName
       objectReference: {fileID: 0}
     - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_fontSize
+      value: 12.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_margin.w
+      value: 180.15009
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_margin.x
+      value: 103.38708
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_margin.y
+      value: 179.94623
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_margin.z
+      value: 101.858604
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
       propertyPath: m_fontColor.b
       value: 0.9450981
       objectReference: {fileID: 0}
@@ -6656,6 +6676,10 @@ PrefabInstance:
     - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4294047151
+      objectReference: {fileID: 0}
+    - target: {fileID: 37078189658077405, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 154580636671491795, guid: 2a67cdafdfa7bd4408e08dcb4b68605e, type: 3}
       propertyPath: m_StringReference.m_TableEntryReference.m_KeyId
