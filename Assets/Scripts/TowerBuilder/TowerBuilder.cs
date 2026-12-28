@@ -364,20 +364,26 @@ public class TowerBuilder : MonoBehaviour
         newStats.towerName = module.name;
 
         if (module.TryGetComponent<IModule>(out IModule newModule))
-        {        
+        {
             if (module.TryGetComponent<IWeapon>(out IWeapon weaponModule))
             {
-                ToggleTowerStatsDisplay(true);             
+                ToggleTowerStatsDisplay(true);
                 newStats.damage = weaponModule.damageMultiplier;
                 newStats.reloadTime = weaponModule.reloadDuration;
                 newStats.attackSpeed = math.round((1 / weaponModule.shootCooldown) * 10) / 10;
                 newStats.maxAmmo = weaponModule.maxAmmoCount;
+
+                return newStats;
             }
 
-            return newStats;
+            if (module.TryGetComponent<BodyModule>(out BodyModule bodyModule))
+            {
+                ToggleTowerStatsDisplay(false);
+                return newStats;
+            }            
         }
-            
-        Debug.LogWarning("No module with stats found");
+
+        Debug.LogWarning("No module found");
         ToggleTowerStatsDisplay(false);
         return newStats;
     }
