@@ -45,11 +45,6 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 1457353355052449799
-  - m_Id: 844573483008
-    m_Localized: 'Health: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449799
   - m_Id: 985695035392
     m_Localized: 'Costs: {0}'
     m_Metadata:
@@ -72,66 +67,10 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 1457353355052449799
-  - m_Id: 248679856487833600
-    m_Localized: Traits
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248684544188784640
-    m_Localized: 'Damage: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449799
-  - m_Id: 248684810992656384
-    m_Localized: 'Fire rate: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449799
-  - m_Id: 248684909445554176
-    m_Localized: 'Magazine: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449799
-  - m_Id: 248685043168354304
-    m_Localized: Shots / s
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248685136894271488
-    m_Localized: Per shot
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248687599462424576
-    m_Localized: Seconds
-    m_Metadata:
-      m_Items: []
-  - m_Id: 248687736758771712
-    m_Localized: 'Reload Time: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449799
-  - m_Id: 249011083370553344
-    m_Localized: Machinegun
-    m_Metadata:
-      m_Items: []
-  - m_Id: 249011178245709824
-    m_Localized: Cannon
-    m_Metadata:
-      m_Items: []
-  - m_Id: 249011537156497408
-    m_Localized: Raygun
-    m_Metadata:
-      m_Items: []
-  - m_Id: 249011993832316928
-    m_Localized: Doomstick
-    m_Metadata:
-      m_Items: []
-  - m_Id: 249031026732425216
-    m_Localized: Projectiles
-    m_Metadata:
-      m_Items: []
   references:
     version: 2
     RefIds:
     - rid: 1457353355052449799
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff030000a080889b81730300a0409c8481730300a0807d4681730300a080d12d847303
+        m_Entries: 00a00080e500000000a0c02fbb00000000a040e3aa00000000a040be26ff0300

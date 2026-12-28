@@ -25,10 +25,10 @@ public class TowerPreviewUpdater : MonoBehaviour
     /// <param name="stats">The stats of the module to display.</param>
     private void UpdateDisplay(ModuleStats stats)
     {
-        towerNameText?.ChangeString("UI", stats.towerName);
-        damageText?.ChangeString("UI", "Damage", stats.damage);
-        reloadTimeText?.ChangeString("UI", "ReloadTime", stats.reloadTime);
-        attackSpeedText?.ChangeString("UI", "FireRate", stats.attackSpeed);
-        maxAmmoText?.ChangeString("UI", "Magazine", stats.maxAmmo);
+        towerNameText?.ChangeString("Workshop", stats.towerName);
+        damageText?.ChangeString("Workshop", "Damage", stats.damage);
+        reloadTimeText?.ChangeString("Workshop", "ReloadTime", stats.reloadTime);
+        attackSpeedText?.ChangeString("Workshop", "FireRate", stats.attackSpeed);
+        maxAmmoText?.ChangeString("Workshop", "Magazine", stats.maxAmmo);
     }
 }

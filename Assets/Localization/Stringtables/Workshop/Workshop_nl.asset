@@ -16,7 +16,8 @@ MonoBehaviour:
     m_Code: nl
   m_SharedData: {fileID: 11400000, guid: 5c46b7b80e72729408ecd50888af6563, type: 2}
   m_Metadata:
-    m_Items: []
+    m_Items:
+    - rid: 2246202826672308228
   m_TableData:
   - m_Id: 20795400192
     m_Localized: Wapens
@@ -106,6 +107,50 @@ MonoBehaviour:
     m_Localized: Helgeweer
     m_Metadata:
       m_Items: []
+  - m_Id: 250058454271516672
+    m_Localized: Eigenschappen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250059517657604096
+    m_Localized: Seconden
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250060105233457152
+    m_Localized: 'Herlaadtijd: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308228
+  - m_Id: 250061891319095296
+    m_Localized: Per schot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250062285642391552
+    m_Localized: Projectielen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250062619454464000
+    m_Localized: Schoten / s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250118041246883840
+    m_Localized: 'Magazijn: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308228
+  - m_Id: 250118444151726080
+    m_Localized: Vuursnelheid {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308228
+  - m_Id: 250118989289611264
+    m_Localized: Schade {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308228
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 2246202826672308228
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00e0ef405764780300e06f880899780300e06f576699780300e02f44e5997803
