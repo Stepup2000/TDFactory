@@ -139,6 +139,18 @@ MonoBehaviour:
     m_Key: Damage
     m_Metadata:
       m_Items: []
+  - m_Id: 250791351777484800
+    m_Key: Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250791389014515712
+    m_Key: Paint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250801310489632768
+    m_Key: ModuleName
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

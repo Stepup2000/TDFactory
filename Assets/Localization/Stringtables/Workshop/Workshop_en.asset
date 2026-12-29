@@ -147,6 +147,18 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 2246202826672308227
+  - m_Id: 250791351777484800
+    m_Localized: Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250791389014515712
+    m_Localized: Paint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250801310489632768
+    m_Localized: Module name
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
