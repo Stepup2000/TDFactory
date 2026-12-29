@@ -166,19 +166,14 @@ public class TowerBuilder : MonoBehaviour
     {
         if (moduleRemover != null)
         {
-            if (_currentDraggableModule == null && _currentModuleRemover == null)
-            {
-                ClearModuleRemover();
-                ClearNewDraggable();
 
+            ClearModuleRemover();
+            ClearNewDraggable();
+
+            if (_currentModuleRemover == null)
+            {              
                 ModuleRemover newModuleRemover = Instantiate<ModuleRemover>(moduleRemover, transform.position, Quaternion.identity);
-
                 _currentModuleRemover = newModuleRemover;
-            }
-            else
-            {
-                ClearNewDraggable();
-                ClearModuleRemover();
             }
         }
     }
