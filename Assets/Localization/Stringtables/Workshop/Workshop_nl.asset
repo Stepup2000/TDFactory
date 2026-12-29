@@ -159,10 +159,19 @@ MonoBehaviour:
     m_Localized: Module naam
     m_Metadata:
       m_Items: []
+  - m_Id: 250832262725099520
+    m_Localized: 'Bezig met toren: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308228
+  - m_Id: 250833691435065344
+    m_Localized: Geen toren geselecteerd
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:
     - rid: 2246202826672308228
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00e0ef405764780300e06f880899780300e06f576699780300e02f44e5997803
+        m_Entries: 00e0ef405764780300e06f880899780300e06f576699780300e02f44e599780300e0ef2d9d227b03

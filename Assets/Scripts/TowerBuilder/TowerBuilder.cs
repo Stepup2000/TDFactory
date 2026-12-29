@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.Mathematics;
+using Unity.VisualScripting.Antlr3.Runtime.Misc;
 using UnityEngine;
 
 /// <summary>
@@ -13,6 +14,7 @@ public class TowerBuilder : MonoBehaviour
     [SerializeField] int _rotationAmount = 90;
     [SerializeField] float _rotationCooldown = 0.5f;
     [SerializeField] private GameObject TowerStatsDisplay;
+    [SerializeField] private ChangeLocalizedString showTowerNumber;
 
     public static event Action<ModuleStats> OnTowerSelected;
 
@@ -24,7 +26,7 @@ public class TowerBuilder : MonoBehaviour
     private ModuleRemover _currentModuleRemover;
     private bool _canRotate = true;
     private Quaternion _oldTowerRotation;
-    private int _currentTowerNumber = 0;
+    private int _currentTowerNumber = -1;
     private GameObject _previousModulePrefab;
 
     /// <summary>
@@ -52,8 +54,9 @@ public class TowerBuilder : MonoBehaviour
     {
         _allTowerParts = new List<TowerPart>();
         CreateTowerParent();
-        SetLoadbuttonsActive();
+        SetModuleButtonsActive(UIType.Load);
         ToggleTowerStatsDisplay(false);
+        UpdateTowerNumberText();
     }
 
 
@@ -308,15 +311,23 @@ public class TowerBuilder : MonoBehaviour
     {
         CreateTowerParent();
         _allTowerParts = new List<TowerPart>();
-    }
+        _currentTowerNumber = -1;
 
+        UpdateTowerNumberText();
+        SetLoadButtonsActive();
+        ToggleTowerStatsDisplay(false);
+    }
+    
     /// <summary>
     /// Loads a saved tower configuration by its index.
     /// </summary>
     /// <param name="towerNumber">The index of the tower to load.</param>
     public void LoadTower(int towerNumber)
     {
+        ClearWorkSpace();        
         _currentTowerNumber = towerNumber;
+        UpdateTowerNumberText();
+
         List<TowerBlueprint> allTowers = PlayerDataManager.Instance.GetAllTowers();
         if (allTowers == null)
         {
@@ -328,7 +339,6 @@ public class TowerBuilder : MonoBehaviour
             Debug.LogWarning("No saved tower found at index: " + towerNumber);
             return;
         }
-        ClearWorkSpace();
 
         TowerBlueprint towerBlueprint = PlayerDataManager.Instance.GetAllTowers()[towerNumber];
 
@@ -406,55 +416,78 @@ public class TowerBuilder : MonoBehaviour
     }
 
     /// <summary>
-    /// Activates the buttons for selecting weapon modules and deactivates others.
-    /// </summary>
-    public void SetWeaponModulebuttonsActive()
-    {
-        EventBus<ToggleWeaponModuleButtonsEvent>.Publish(new ToggleWeaponModuleButtonsEvent(true));
-        EventBus<ToggleDetectionModuleButtonsEvent>.Publish(new ToggleDetectionModuleButtonsEvent(false));
-        EventBus<ToggleBodyModuleButtonsEvent>.Publish(new ToggleBodyModuleButtonsEvent(false));
-        EventBus<ToggleLoadButtonsEvent>.Publish(new ToggleLoadButtonsEvent(false));
-    }
-
-    /// <summary>
-    /// Activates the buttons for selecting detection modules and deactivates others.
-    /// </summary>
-    public void SetDetectionModulebuttonsActive()
-    {
-        EventBus<ToggleWeaponModuleButtonsEvent>.Publish(new ToggleWeaponModuleButtonsEvent(false));
-        EventBus<ToggleDetectionModuleButtonsEvent>.Publish(new ToggleDetectionModuleButtonsEvent(true));
-        EventBus<ToggleBodyModuleButtonsEvent>.Publish(new ToggleBodyModuleButtonsEvent(false));
-        EventBus<ToggleLoadButtonsEvent>.Publish(new ToggleLoadButtonsEvent(false));
-    }
-
-    /// <summary>
-    /// Activates the buttons for selecting body modules and deactivates others.
-    /// </summary>
-    public void SetBodyModulebuttonsActive()
-    {
-        EventBus<ToggleWeaponModuleButtonsEvent>.Publish(new ToggleWeaponModuleButtonsEvent(false));
-        EventBus<ToggleDetectionModuleButtonsEvent>.Publish(new ToggleDetectionModuleButtonsEvent(false));
-        EventBus<ToggleBodyModuleButtonsEvent>.Publish(new ToggleBodyModuleButtonsEvent(true));
-        EventBus<ToggleLoadButtonsEvent>.Publish(new ToggleLoadButtonsEvent(false));
-    }
-
-    /// <summary>
-    /// Activates the load buttons and deactivates others.
-    /// </summary>
-    public void SetLoadbuttonsActive()
-    {
-        EventBus<ToggleWeaponModuleButtonsEvent>.Publish(new ToggleWeaponModuleButtonsEvent(false));
-        EventBus<ToggleDetectionModuleButtonsEvent>.Publish(new ToggleDetectionModuleButtonsEvent(false));
-        EventBus<ToggleBodyModuleButtonsEvent>.Publish(new ToggleBodyModuleButtonsEvent(false));
-        EventBus<ToggleLoadButtonsEvent>.Publish(new ToggleLoadButtonsEvent(true));
-    }
-
-
-    /// <summary>
     /// Loads the game level where tower defense occurs.
     /// </summary>
     public void LoadLevel()
     {
         LevelManager.LoadLevel("Level");
     }
+
+    /// <summary>
+    /// Activates the buttons for the selected module type and deactivates the others.
+    /// </summary>
+    private void SetModuleButtonsActive(UIType selectedModule)
+    {
+        if (_currentTowerNumber != -1 || selectedModule == UIType.Load)
+        {
+            EventBus<ToggleWeaponModuleButtonsEvent>.Publish(
+            new ToggleWeaponModuleButtonsEvent(selectedModule == UIType.Weapon));
+
+            EventBus<ToggleDetectionModuleButtonsEvent>.Publish(
+                new ToggleDetectionModuleButtonsEvent(selectedModule == UIType.Detection));
+
+            EventBus<ToggleBodyModuleButtonsEvent>.Publish(
+                new ToggleBodyModuleButtonsEvent(selectedModule == UIType.Body));
+
+            EventBus<ToggleLoadButtonsEvent>.Publish(
+                new ToggleLoadButtonsEvent(selectedModule == UIType.Load));
+        }
+    }
+
+    /// <summary>
+    /// Updates the tower number text in the UI based on the current tower being worked on.
+    /// </summary>
+    private void UpdateTowerNumberText()
+    {
+        if (_currentTowerNumber == -1)
+        {
+            showTowerNumber?.ChangeString("Workshop", "NoTowerSelected");
+        }
+        else
+        {
+            showTowerNumber?.ChangeString(
+                "Workshop",
+                "WorkingOnTower",
+                _currentTowerNumber + 1
+            );
+        }
+    }
+
+    public void SetWeaponModuleButtonsActive()
+    {
+        SetModuleButtonsActive(UIType.Weapon);
+    }
+
+    public void SetDetectionModuleButtonsActive()
+    {
+        SetModuleButtonsActive(UIType.Detection);
+    }
+
+    public void SetBodyModuleButtonsActive()
+    {
+        SetModuleButtonsActive(UIType.Body);
+    }
+
+    public void SetLoadButtonsActive()
+    {
+        SetModuleButtonsActive(UIType.Load);
+    }
+}
+
+public enum UIType
+{
+    Weapon,
+    Detection,
+    Body,
+    Load
 }
