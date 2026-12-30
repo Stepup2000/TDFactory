@@ -19,11 +19,6 @@ MonoBehaviour:
     m_Items:
     - rid: 1457353355052449800
   m_TableData:
-  - m_Id: 844573483008
-    m_Localized: 'Leben: {0}'
-    m_Metadata:
-      m_Items:
-      - rid: 1457353355052449800
   - m_Id: 530353004544
     m_Localized: "Men\xFC"
     m_Metadata:
@@ -64,7 +59,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 293813599903744
-    m_Localized: Freie platz
+    m_Localized: Leer
     m_Metadata:
       m_Items: []
   - m_Id: 1124966795878400
@@ -78,4 +73,4 @@ MonoBehaviour:
     - rid: 1457353355052449800
       type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
       data:
-        m_Entries: 00a00080e500000000a080a4c400000000a0c02fbb00000000a040e3aa00000000a040be26ff0300
+        m_Entries: 00a00080e500000000a0c02fbb00000000a040e3aa00000000a040be26ff0300

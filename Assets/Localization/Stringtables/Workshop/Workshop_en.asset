@@ -16,7 +16,8 @@ MonoBehaviour:
     m_Code: en
   m_SharedData: {fileID: 11400000, guid: 5c46b7b80e72729408ecd50888af6563, type: 2}
   m_Metadata:
-    m_Items: []
+    m_Items:
+    - rid: 2246202826672308227
   m_TableData:
   - m_Id: 20795400192
     m_Localized: Weapons
@@ -87,7 +88,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2006974504960
-    m_Localized: Delete
+    m_Localized: Remove
     m_Metadata:
       m_Items: []
   - m_Id: 2056878333952
@@ -106,6 +107,71 @@ MonoBehaviour:
     m_Localized: Doomstick
     m_Metadata:
       m_Items: []
+  - m_Id: 250058454271516672
+    m_Localized: Traits
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250059517657604096
+    m_Localized: Seconds
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250060105233457152
+    m_Localized: 'Reload time: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308227
+  - m_Id: 250061891319095296
+    m_Localized: Per shot
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250062285642391552
+    m_Localized: Projectiles
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250062619454464000
+    m_Localized: Shots / s
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250118041246883840
+    m_Localized: 'Magazine: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308227
+  - m_Id: 250118444151726080
+    m_Localized: "Fire rate {0}\t"
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308227
+  - m_Id: 250118989289611264
+    m_Localized: Damage {0}
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308227
+  - m_Id: 250791351777484800
+    m_Localized: Support
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250791389014515712
+    m_Localized: Paint
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250801310489632768
+    m_Localized: Module name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 250832262725099520
+    m_Localized: 'Working on tower: {0}'
+    m_Metadata:
+      m_Items:
+      - rid: 2246202826672308227
+  - m_Id: 250833691435065344
+    m_Localized: No tower selected
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 2246202826672308227
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 00e0ef405764780300e06f880899780300e06f576699780300e02f44e599780300e0ef2d9d227b03
