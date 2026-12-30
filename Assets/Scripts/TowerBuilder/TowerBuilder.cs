@@ -327,6 +327,7 @@ public class TowerBuilder : MonoBehaviour
         ClearWorkSpace();        
         _currentTowerNumber = towerNumber;
         UpdateTowerNumberText();
+        SetBodyModuleButtonsActive();
 
         List<TowerBlueprint> allTowers = PlayerDataManager.Instance.GetAllTowers();
         if (allTowers == null)
